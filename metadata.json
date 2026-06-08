@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora de ROI",
+  "description": "Uma calculadora simples e direta de Retorno Sobre o Investimento (ROI) e tempo de recuperação (Payback) para avaliar negócios com Prós e Contras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
